@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="formulario.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="tela">
+            <h1>Salao de Festas Alegria</h1>
+        </div>
+    </header>
+
+    <div class="login">
+        <form action= "cadastro.php" method="post" onsubmit="return cadastrar()">
+        <label for="idcliente">idcliente:</label>
+        <input type="text" id="idcliente" name="idcliente" required>
+
+        <label for="telefone">nome</label>
+        <input type="text" id="nome" name=nome" required>
+
+        <label for="senha">cpf:</label>
+        <input type="text" id="senha" name="senha" required>
+
+        <label for="telefone">telefone:</label>
+        <input type="text" id="telefone" name="telefone" required>
+
+        <label for="email">email</label>
+        <input type="text" id="email" name=email" required>
+
+        <label for="email">cpf:</label>
+        <input type="text" id="email" name="email" required>
+
+
+        <button type="submit" id="botao" href="">Salvar</button>
+        </form>
+    </div>
+</body>
+</html>

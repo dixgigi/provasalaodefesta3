@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="locacao.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="tela">
+            <h1>Salao de Festas Alegria</h1>
+        </div>
+    </header>
+
+    <div class="login">
+        <form action= "cadastro.php" method="post" onsubmit="return cadastrar()">
+        <label for="idlocacao">idlocacao:</label>
+        <input type="text" id="idlocacao" name="idlocacao" required>
+
+        <label for="nome_cliente">nome do cliente:</label>
+        <input type="text" id="nome_cliente" name=nome_cliente" required>
+
+        <label for="data_evento">data do evento:</label>
+        <input type="text" id="data_evento" name="data_evento" required>
+
+        <label for="horario_inicio">horário de início:</label>
+        <input type="text" id="horario_inicio" name="horario_inicio" required>
+
+        <label for="horario_fim">horário de fim:</label>
+        <input type="text" id="horario_fim" name="horario_fim" required>
+
+        <label for="tipo_evento">tipo do evento:</label>
+        <input type="text" id="tipo_evento" name="tipo_evento" required>
+
+        <label for="quantidade_convidados">quantidade de concidados:</label>
+        <input type="text" id="quantidade_convidados" name="quantidade_convidados" required>
+
+        <label for="status_locacao">Status de locacao:</label>
+        <input type="text" id="status_locacao" name="status_locacao" required>
+        
+        <label for="observacao">observação:</label>
+        <input type="text" id="observacao" name="observacao" required>
+
+
+
+        <button type="submit" id="botao" href="">Salvar</button>
+        </form>
+    </div>
+</body>
+</html>
